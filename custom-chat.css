@@ -1,0 +1,207 @@
+/* 🌟 CUSTOM BEAUTIFIED STYLES - GREEN HEADER + WOOD INBOX */
+/* OVERRIDES n8n DEFAULTS - 100% BASED ON YOUR STRUCTURE */
+:root {
+  /* 🌈 WOOD & GREEN COLORS (Your structure + Wood theme) */
+  --chat--color-primary: #228B22;                    /* GREEN HEADER */
+  --chat--color-primary-shade-50: #32CD32;           /* GREEN HOVER */
+  --chat--color-primary-shade-100: #006400;          /* DARK GREEN */
+  --chat--color-secondary: #8B4513;                  /* WOOD BROWN */
+  --chat--color-secondary-shade-50: #A0522D;         /* WOOD MEDIUM */
+  --chat--color-white: #FFF8DC;                      /* CREAM PAPER */
+  --chat--color-light: #F5DEB3;                      /* WOOD LIGHT */
+  --chat--color-light-shade-50: #DEB887;             /* WOOD BORDER */
+  --chat--color-light-shade-100: #D2B48C;            /* WOOD GRAIN */
+  --chat--color-medium: #CD853F;                     /* WOOD TEXT */
+  --chat--color-dark: #654321;                       /* WOOD SHADOW */
+  --chat--color-disabled: #D2691E;                   /* WOOD ACCENT */
+  --chat--color-typing: #228B22;                     /* GREEN DOTS */
+
+  /* 📐 Your Exact Layout (Unchanged!) */
+  --chat--spacing: 1.25rem;
+  --chat--border-radius: 1rem;
+  --chat--transition-duration: 0.3s ease;
+  --chat--font-family: (
+    -apple-system,
+    BlinkMacSystemFont,
+    'Inter', 'Segoe UI',
+    Roboto, Oxygen-Sans,
+    Ubuntu, Cantarell,
+    'Helvetica Neue',
+    sans-serif
+  );
+  --chat--shadow-sm: 0 1px 2px 0 rgba(139, 69, 19, 0.15);
+  --chat--shadow-md: 0 4px 6px -1px rgba(139, 69, 19, 0.2), 0 2px 4px -1px rgba(139, 69, 19, 0.1);
+  --chat--shadow-lg: 0 10px 15px -3px rgba(139, 69, 19, 0.25), 0 4px 6px -2px rgba(139, 69, 19, 0.15);
+
+  /* 🖥️ Your Exact Window (Unchanged!) */
+  --chat--window--width: 420px;
+  --chat--window--height: 620px;
+  --chat--window--bottom: var(--chat--spacing);
+  --chat--window--right: var(--chat--spacing);
+  --chat--window--z-index: 9999;
+  --chat--window--border: 3px solid var(--chat--color-secondary);
+  --chat--window--border-radius: var(--chat--border-radius);
+  --chat--window--margin-bottom: var(--chat--spacing);
+
+  /* 🎯 GREEN HEADER (Your structure + Green!) */
+  --chat--header-height: auto;
+  --chat--header--padding: var(--chat--spacing) 1.5rem;
+  --chat--header--background: linear-gradient(135deg, var(--chat--color-primary) 0%, var(--chat--color-primary-shade-50) 100%);
+  --chat--header--color: var(--chat--color-white);
+  --chat--header--border-top: none;
+  --chat--header--border-bottom: 3px solid var(--chat--color-secondary);
+  --chat--heading--font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+  --chat--heading--font-weight: 700;
+  --chat--subtitle--font-size: 0.875rem;
+  --chat--subtitle--line-height: 1.4;
+  --chat--subtitle--color: rgba(255, 255, 255, 0.9);
+
+  /* 💬 WOOD MESSAGES (Your structure + Wood!) */
+  --chat--message--font-size: 0.95rem;
+  --chat--message--padding: 1rem 1.25rem;
+  --chat--message--border-radius: 1.125rem;
+  --chat--message-line-height: 1.6;
+  --chat--message--margin-bottom: 1rem;
+  --chat--message--bot--background: linear-gradient(135deg, var(--chat--color-light) 0%, var(--chat--color-white) 100%);
+  --chat--message--bot--color: var(--chat--color-dark);
+  --chat--message--bot--border: 2px solid var(--chat--color-light-shade-50);
+  --chat--message--bot--shadow: inset 0 2px 4px rgba(139, 69, 19, 0.1), var(--chat--shadow-sm);
+  --chat--message--user--background: linear-gradient(135deg, var(--chat--color-primary) 0%, var(--chat--color-primary-shade-50) 100%);
+  --chat--message--user--color: var(--chat--color-white);
+  --chat--message--user--border: 2px solid var(--chat--color-primary-shade-100);
+  --chat--message--user--shadow: var(--chat--shadow-md);
+  --chat--message--pre--background: rgba(139, 69, 19, 0.05);
+  --chat--messages-list--padding: 1.5rem var(--chat--spacing);
+  --chat--messages-list--background: 
+    linear-gradient(135deg, var(--chat--color-light-shade-100) 0%, var(--chat--color-light) 100%),
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(139, 69, 19, 0.08) 2px, rgba(139, 69, 19, 0.08) 4px);
+
+  /* 🔘 GREEN TOGGLE (Your structure + Green!) */
+  --chat--toggle--size: 68px;
+  --chat--toggle--width: var(--chat--toggle--size);
+  --chat--toggle--height: var(--chat--toggle--size);
+  --chat--toggle--border-radius: 50%;
+  --chat--toggle--background: linear-gradient(135deg, var(--chat--color-primary) 0%, var(--chat--color-primary-shade-50) 100%);
+  --chat--toggle--hover--background: linear-gradient(135deg, var(--chat--color-primary-shade-50) 0%, var(--chat--color-primary-shade-100) 100%);
+  --chat--toggle--active--background: linear-gradient(135deg, var(--chat--color-primary-shade-100) 0%, var(--chat--color-primary-shade-50) 100%);
+  --chat--toggle--color: var(--chat--color-white);
+  --chat--toggle--shadow: var(--chat--shadow-lg);
+
+  /* ⌨️ WOOD INPUT (Your structure + Wood frame!) */
+  --chat--textarea--height: 56px;
+  --chat--textarea--max-height: 32rem;
+  --chat--input--font-size: inherit;
+  --chat--input--border: 2px solid var(--chat--color-light-shade-50);
+  --chat--input--border-radius: 0.875rem;
+  --chat--input--padding: 0.875rem 1rem;
+  --chat--input--background: var(--chat--color-white);
+  --chat--input--text-color: var(--chat--color-dark);
+  --chat--input--line-height: 1.5;
+  --chat--input--placeholder--font-size: var(--chat--input--font-size);
+  --chat--input--placeholder--color: var(--chat--color-medium);
+  --chat--input--border-active: 2px solid var(--chat--color-primary);
+  --chat--input--left--panel--width: 2.5rem;
+
+  /* 🎨 GREEN BUTTONS (Your structure + Green!) */
+  --chat--button--color: var(--chat--color-white);
+  --chat--button--background: linear-gradient(135deg, var(--chat--color-primary) 0%, var(--chat--color-primary-shade-50) 100%);
+  --chat--button--padding: 0.625rem 1.25rem;
+  --chat--button--border-radius: 0.75rem;
+  --chat--button--hover--color: var(--chat--color-white);
+  --chat--button--hover--background: linear-gradient(135deg, var(--chat--color-primary-shade-50) 0%, var(--chat--color-primary-shade-100) 100%);
+  --chat--close--button--color-hover: var(--chat--color-primary);
+
+  /* 📎 WOOD SEND BUTTON (Your structure + Wood accents!) */
+  --chat--input--send--button--background: var(--chat--color-white);
+  --chat--input--send--button--color: var(--chat--color-primary);
+  --chat--input--send--button--background-hover: rgba(34, 139, 34, 0.1);
+  --chat--input--send--button--color-hover: var(--chat--color-primary-shade-50);
+  --chat--input--file--button--background: var(--chat--color-white);
+  --chat--input--file--button--color: var(--chat--color-secondary);
+  --chat--input--file--button--background-hover: rgba(139, 69, 19, 0.1);
+  --chat--input--file--button--color-hover: var(--chat--color-secondary-shade-50);
+  --chat--files-spacing: 0.5rem;
+
+  /* 🏠 WOOD BODY & FOOTER (Your structure + Wood!) */
+  --chat--body--background: var(--chat--color-light);
+  --chat--footer--background: linear-gradient(135deg, var(--chat--color-secondary) 0%, var(--chat--color-secondary-shade-50) 100%);
+  --chat--footer--color: var(--chat--color-white);
+  --chat--footer--border-top: 3px solid var(--chat--color-light-shade-50);
+  --chat--footer--padding: var(--chat--spacing) 1rem;
+}
+
+/* 🎨 Your Exact Class Overrides (Enhanced for Wood!) */
+.chat-message {
+  max-width: 75%;
+  word-wrap: break-word;
+  animation: slideIn 0.3s ease-out;
+  box-shadow: var(--chat--shadow-md) !important;
+  transform: rotate(0deg);
+  transition: transform 0.2s ease;
+}
+
+.chat-message.user {
+  transform: rotate(1deg) !important;
+  margin-left: 15% !important;
+}
+
+.chat-message.bot {
+  transform: rotate(-1deg) !important;
+  margin-right: 15% !important;
+}
+
+.chat-message:last-child {
+  margin-bottom: 1.5rem;
+}
+
+/* ✨ Your Exact Animations (Unchanged!) */
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 📱 Your Exact Mobile Optimizations (Unchanged!) */
+@media (max-width: 480px) {
+  :root {
+    --chat--window--width: calc(100vw - 2rem);
+    --chat--window--height: 80vh;
+    --chat--window--bottom: 1rem;
+    --chat--window--right: 1rem;
+    --chat--toggle--size: 56px;
+  }
+}
+
+/* 🎯 Your Exact Typing Indicator (Green dots!) */
+.chat-typing {
+  background: linear-gradient(90deg, var(--chat--color-light) 0%, var(--chat--color-light-shade-50) 100%);
+  border-radius: var(--chat--border-radius);
+  padding: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  box-shadow: var(--chat--shadow-sm);
+  border: 2px solid var(--chat--color-light-shade-50);
+}
+
+.chat-typing::after {
+  content: '';
+  width: 4px;
+  height: 4px;
+  background: var(--chat--color-typing);
+  border-radius: 50%;
+  animation: typing 1.4s infinite ease-in-out;
+}
+
+@keyframes typing {
+  0%, 60%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-10px); }
+}
+
+/* Your Exact Smooth Transitions (Unchanged!) */
+.chat-window, .chat-toggle, .chat-input, .chat-button {
+  transition: all var(--chat--transition-duration) !important;
+}
+
+.chat-window:hover {
+  box-shadow: var(--chat--shadow-lg) !important;
+  border-color: var(--chat--color-primary) !important;
+}
